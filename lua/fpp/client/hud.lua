@@ -1,4 +1,4 @@
-CreateClientConVar("fpp_showhud","1",true,false,"ASC COMMAND: This will show the falco prop protection hud on the left of your screen")
+CreateClientConVar("fpp_showhud","1",true,true,"ASC COMMAND: This will show the falco prop protection hud on the left of your screen")
 
 FPP = FPP or {}
 
