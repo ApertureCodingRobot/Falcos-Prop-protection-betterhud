@@ -1,5 +1,3 @@
-CreateClientConVar("fpp_showhud","1",true,true,"ASC COMMAND: This will show the falco prop protection hud on the left of your screen")
-
 FPP = FPP or {}
 
 surface.CreateFont("TabLarge", {
@@ -187,7 +185,6 @@ local boxBackground = Color(0, 0, 0, 110)
 local canTouchTextColor = Color(255, 255, 255, 255)
 local cannotTouchTextColor = Color(255, 0, 0, 255)
 local function HUDPaint()
-    if GetConVar("fpp_showhud"):GetString() == "0" then return end
     
     local i = 0
     for k, v in pairs(HUDNotes) do
